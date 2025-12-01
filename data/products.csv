@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,SupplierID,CurrentPrice,StockQuantity,Weight_kg,IsDiscontinued
+PROD101,Basic Widget,Electronics,SUPP001,25.00,150,0.2,FALSE
+PROD102,Premium Gizmo,Electronics,SUPP001,50.00,75,0.5,FALSE
+PROD103,Economy Doodad,Home,SUPP002,10.00,200,0.1,FALSE
+PROD104,Luxury Gadget,Electronics,SUPP001,30.00,120,0.3,FALSE
+PROD105,Simple Thingamajig,Home,SUPP003,5.00,300,0.05,FALSE
+PROD106,Mega Device,Electronics,SUPP001,100.00,50,1.0,FALSE
+PROD107,Artisan Craft,Crafts,SUPP004,75.00,30,0.8,FALSE
+PROD108,Vintage Item,Collectibles,SUPP005,15.00,10,0.4,TRUE
+PROD109,Essential Kit,Home,SUPP002,40.00,90,0.7,FALSE
+PROD110,Special Edition,Electronics,SUPP001,120.00,20,1.5,FALSE
+PROD111,Outdoor Gear,Sports,SUPP006,80.00,60,2.0,FALSE
+PROD112,Kitchen Utensil,Home,SUPP002,20.00,180,0.3,FALSE
+PROD101,Basic Widget,Electronics,SUPP001,25.00,150,0.2,FALSE
+PROD113,Smart Home Device,Electronics,SUPP001,60.00,45,0.6,FALSE
+PROD114,Decorative Accent,Home,SUPP003,35.00,110,0.9,FALSE
+PROD115,Kids Toy,Toys,SUPP004,20.00,250,0.25,FALSE
+PROD116,Pet Accessory,Pets,SUPP005,15.00,130,0.35,FALSE
+PROD117,Fitness Tracker,Electronics,SUPP001,90.00,70,0.15,FALSE
+PROD118,Garden Tool,Home,SUPP006,25.00,100,1.1,FALSE
+PROD119,Travel Mug,Kitchen,SUPP002,18.00,160,0.2,FALSE

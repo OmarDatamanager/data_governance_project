@@ -1,0 +1,22 @@
+CustomerID,FirstName,LastName,Email,PhoneNumber,AddressLine1,City,State,ZipCode,Country,DateRegistered,MarketingOptIn,LastLoginDate,CustomerSegment
+CUST001,Alice,Smith,alice.smith@example.com,+1-555-100-0001,123 Main St,New York,NY,10001,USA,2022-01-15,TRUE,2023-11-01,Gold
+CUST002,Bob,Johnson,bob.j@mail.net,555-100-0002,456 Oak Ave,Los Angeles,CA,90210,USA,2022-02-20,TRUE,2023-10-25,Silver
+cust003,Charlie,Brown,charlie.brown@example.com,null,789 Pine Ln,Houston,TX,77001,US,2022-03-10,FALSE,2023-09-15,Bronze
+CUST004,Diana,Prince,diana.p@mail.net,+1.555.100.0004,101 Hero Blvd,Washington,DC,20001,United States,2022-04-05,TRUE,2023-11-05,Gold
+CUST005,Eve,Adams,eve@example.com,(555) 100-0005,202 Elm St,Miami,FL,33101,USA,2022-05-12,FALSE,2023-08-01,Silver
+CUST006,Frank,White,frank.w@mail.net,5551000006,303 Maple Rd,Chicago,IL,60601,USA,2022-06-18,1,2023-10-10,Bronze
+CUST007,Grace,Taylor,grace@example,null,404 Cedar Dr,San Francisco,CA,94102,US,2022-07-22,TRUE,2023-09-01,Gold
+CUST008,Heidi,Clark,heidi.c@mail.net,+1-555-100-0008,505 Birch Pkwy,Boston,MA,02108,USA,08/30/2022,FALSE,2023-11-03,Silver
+CUST009,Ivan,Hall,ivan.hall@example.com,555.100.0009,606 Willow Ct,Seattle,WA,98101,USA,2022-09-01,TRUE,,New
+CUST010,Judy,King,judy@example.com,+1-555-100-0010,707 Fir Ave,Denver,CO,80202,United States,2022-10-07,0,2023-11-02,Bronze
+C,Kevin,Lee,kevin.lee@mail.net,555-100-0011,808 Spruce St,Austin,TX,78701,USA,2022-11-11,TRUE,2023-10-20,Silver
+CUST012,Liam,Moore,liam@example.com,(555) 100-0012,909 Poplar Pl,Portland,OR,97204,US,2022-12-05,FALSE,2023-09-05,New
+CUST001,Alice,Smith,alice.smith@example.com,+1-555-100-0001,123 Main St,New York,NY,10001,USA,2022-01-15,TRUE,2023-11-01,Gold
+CUST013,Mia,Nelson,mia.n@mail.net,555-100-0013,111 P.O. Box,Dallas,TX,75201,USA,01/20/2023,1,2023-10-01,Bronze
+CUST014,Noah,Patel,noah@example.com,null,222 Blvd de la Rosa,Miami,FL,33101,USA,2023-02-28,TRUE,2023-11-08,Gold
+CUST015,Olivia,Quinn,olivia.q@mail.net,+1-555-100-0015,333 Park Rd,Atlanta,GA,30303,US,2023-03-01,FALSE,2023-07-11,Silver
+CUST016,Peter,Robinson,peter@example.com,555.100.0016,444 River Way,Charlotte,NC,28202,United States,2023-04-10,TRUE,2023-11-09,New
+CUST017,Quinn,Scott,null,+1-555-100-0017,555 Lake Dr,Orlando,FL,32801,USA,2023-05-19,0,2023-10-18,Bronze
+CUST018,Rachel,Turner,rachel.t@mail.net,(555) 100-0018,666 Hilltop,Phoenix,AZ,85004,USA,2023-06-25,TRUE,2023-11-06,Gold
+CUST019,Sam,Underwood,sam@example.com,5551000019,777 Valley St,Las Vegas,NV,89101,US,2023-07-07,FALSE,2023-09-22,Silver
+CUST020,Tina,Vance,tina.v@mail.net,null,888 Summit Ave,Salt Lake City,UT,84101,USA,2023-08-14,TRUE,2023-11-04,New
